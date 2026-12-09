@@ -1,6 +1,6 @@
 +++
 title = "Home"
-description = "Abhimanyu Sikarwar is a software engineer in Bangalore building AI agent systems and MCP servers. Currently working on mCharge, an AI assistant for doctors."
+description = "Abhimanyu Sikarwar is a senior frontend engineer in Bengaluru with 8+ years in React, Next.js, Angular and TypeScript, building fintech products, design systems and AI interfaces."
 +++
 
 # Hi, I'm Abhimanyu Sikarwar
@@ -9,15 +9,17 @@ description = "Abhimanyu Sikarwar is a software engineer in Bangalore building A
 
   <div class="home-content">
 
-I'm Abhimanyu, though you might stumble across `@asikarwar` in some corners of the internet. I'm a Sr. Software Engineer at [Kodo](https://kodo.com/), where I build fintech platforms and, lately, production AI systems. The most recent is an agentic assistant that answers questions about invoices, reimbursements, and transactions in plain language, built on LangChain and LangGraph.
+I'm Abhimanyu, though you might stumble across `@asikarwar` in some corners of the internet. I'm a frontend engineer in Bengaluru with 8+ years of React, Next.js, Angular and TypeScript, mostly on fintech and insurance products.
 
-Right now I'm building [mCharge](https://mcharge.in), an AI assistant for India's doctors. It writes clinical notes and discharge summaries, reads photos of lab reports and ECGs, checks drug doses and interactions, and explains a diagnosis in the patient's language. Underneath is an orchestration platform with custom and remote MCP servers, skills, projects, and patient history memory. Its [tools directory](https://mcharge.in/tools) has 37 clinical calculators, 23 data lookups, and 24 medical datasets, all callable by any AI assistant over MCP.
+I'm a Senior Software Engineer and team lead at [Kodo](https://kodo.com/), a corporate card and B2B payments platform used by 2,000+ companies. I lead a small group of developers and interns across four products. I built KodoNorth from scratch: a treasury app that moves idle company cash into low-risk liquid funds and pulls it back before vendor payments are due. Its agent talks through a chat interface that streams responses over Server-Sent Events, and nothing it recommends runs until a person approves it. The app and its admin console share a component library I built on shadcn/ui and Radix.
 
-Most of my 7+ years have been in JavaScript and TypeScript (Svelte, React, Angular, Node.js), with Python, Rust, and Go where they fit better. The work I keep coming back to is AI orchestration: multi-agent workflows, tool use, and [Model Context Protocol](https://modelcontextprotocol.io/) servers that let assistants like Claude and ChatGPT act on real systems.
+Other things I've built at Kodo: the procure-to-pay platform with configurable approval chains, invoice capture where an OCR agent reads PDF invoices (also reachable from Claude and ChatGPT over MCP), and Kodo Konsole, the internal console our ops and underwriting teams use. I also cut page loads from 3–5 seconds to under 1.5. I use Claude Code and Codex every day, and I wrote an agent that picks up tagged Azure DevOps tasks and opens pull requests with updated Playwright snapshots.
 
-Before Kodo, I led frontend engineering at [Artivatic Data Labs](https://artivatic.ai/) on AI insurance underwriting and fraud detection platforms, and built full-stack products at Swipebucks across edtech and e-commerce.
+Before Kodo, I led a team of frontend, backend and ML engineers at [Artivatic Data Labs](https://artivatic.ai/), an insurtech company. I built the underwriter workbench for AUSIS, an AI underwriting platform launched with Aditya Birla Sun Life Insurance, and led the move of VINCRM, a vehicle-damage claims product, from Angular to React. I started at Swipebucks, building Angular apps, a shared component library on Angular Material, and Node.js backends.
 
-I write about what I build in [posts](@/posts/_index.md). You can also find me on [GitHub](https://github.com/abhimanyu-sikarwar), [LinkedIn](https://www.linkedin.com/in/sikarwarabhi), and [X](https://x.com/sikarwarabhi).
+Outside work I'm building [mCharge](https://mcharge.in), an AI assistant for India's doctors. It writes clinical notes and discharge summaries, reads photos of lab reports and ECGs, checks drug doses and interactions, and explains a diagnosis in the patient's language. I shipped the Android and web apps in six weeks. Its [tools directory](https://mcharge.in/tools) has 37 clinical calculators, 23 data lookups, and 24 medical datasets, all callable by any AI assistant over [MCP](https://modelcontextprotocol.io/).
+
+My [resume](@/resume/index.md) has the details. I write about what I build in [posts](@/posts/_index.md), and you can also find me on [GitHub](https://github.com/abhimanyu-sikarwar), [LinkedIn](https://www.linkedin.com/in/sikarwarabhi), and [X](https://x.com/sikarwarabhi).
 
   </div>
 

@@ -1,0 +1,12 @@
+{
+  "name": "resume-builder",
+  "description": "Builds the frontend resume (site data, DOCX, PDF, JSON Resume) from content.js",
+  "main": "build.js",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "docx": "^9.16.2"
+  },
+  "private": true
+}

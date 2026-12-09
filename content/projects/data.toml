@@ -23,17 +23,8 @@ links = [
 
 [[project]]
 name = "AUSIS"
-description = "AI-driven underwriting engine scoring insurance applications using multi-modal inputs — medical records, financial history, location-based fraud signals, and wearable health data."
-links = [
-  { name = "Blog", url = "https://abhimanyusikarwar.com/posts/ausis/" },
-]
-
-[[project]]
-name = "Wipro's Intelligent Underwriter"
-description = "Enterprise-grade AI underwriting platform serving 500+ users, surfacing ML model outputs for automated insurance underwriting decisions."
-links = [
-  { name = "Blog", url = "https://abhimanyusikarwar.com/posts/wipro-intelligent/" },
-]
+description = "AI underwriting platform launched with Aditya Birla Sun Life Insurance; it handles about 10,000 policies a day and automates 93%+ of decisions in under 60 seconds. I built the underwriter workbench, document viewer and risk-score screens. The workbench shows 1,200+ risk parameters from 15+ data sources (KYC, bureau, medical, wearables) for the fewer than 7% of cases that need a human decision."
+links = []
 
 [[project]]
 name = "BhashaSethu (Local Guide)"

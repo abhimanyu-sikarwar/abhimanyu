@@ -184,6 +184,8 @@
       white-space: nowrap;
     }
 
+    .entry-context { font-size: 0.82rem; color: var(--muted); margin-top: 0.3rem; }
+
     .entry-tech {
       font-size: 0.8rem;
       color: var(--accent);
@@ -326,6 +328,7 @@
         </div>
         <span class="entry-dates">{{ self::fdate(d=job.startDate) }} – {{ self::fdate(d=job.endDate) }}</span>
       </div>
+      {% if job.summary %}<p class="entry-context">{{ job.summary }}</p>{% endif %}
       <ul>
         {% for b in job.bullets %}<li>{{ b }}</li>{% endfor %}
       </ul>
@@ -361,7 +364,7 @@
           <div class="entry-role">{{ edu.degree }}</div>
           <div class="entry-org">{{ edu.institution }} · {{ edu.location }}</div>
         </div>
-        <span class="entry-dates">{{ self::fdate(d=edu.startDate) }} – {{ self::fdate(d=edu.graduationDate) }}</span>
+        {% if edu.startDate %}<span class="entry-dates">{{ self::fdate(d=edu.startDate) }} – {{ self::fdate(d=edu.graduationDate) }}</span>{% endif %}
       </div>
       {% if edu.highlights %}
       <ul>

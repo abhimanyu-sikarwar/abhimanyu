@@ -1,7 +1,7 @@
 # The URL the site will be built for
 base_url = "https://abhimanyusikarwar.com/"
 title = "Abhimanyu Sikarwar"
-description = "Abhimanyu Sikarwar, a software engineer in Bangalore building AI agent systems and MCP servers. Notes on programming, tech and life."
+description = "Abhimanyu Sikarwar, a senior frontend engineer in Bengaluru working in React, Next.js and TypeScript. Notes on programming, tech and life."
 generate_feeds = false
 feed_filenames = ["atom.xml"] # default template
 
@@ -30,7 +30,7 @@ date_format="%d %b, %Y"
 # Fallback social sharing image. Replace with a 1200x630 branded image when you have one.
 default_og_image = "/images/website/profile.png"
 # Longer, keyword-bearing title used only in the <title> tag on the homepage.
-home_title = "Abhimanyu Sikarwar — AI Agents and MCP Servers"
+home_title = "Abhimanyu Sikarwar — Senior Frontend / UI Engineer"
 
 [[extra.main_menu]]
 name = "Posts"

@@ -12,7 +12,7 @@ For the past six weeks I've been building [mCharge](https://mcharge.in), an AI a
 
 ## Why doctors
 
-I'd spent the previous couple of years on agentic systems: a production reporting assistant at work, MCP side projects at home. Somewhere in there I went down a rabbit hole of "AI in medicine" content — a hospitalist walking through his day with AI, a TV report on AI scribes and their privacy tradeoffs, a GP listing the ways he uses AI to claw back admin time. I ended up merging notes from all three into one backlog, and a pattern stood out: the thing doctors want most is not diagnosis, it's escape from paperwork.
+I'd spent the previous couple of years on agentic systems: AI agents in production at work, MCP side projects at home. Somewhere in there I went down a rabbit hole of "AI in medicine" content — a hospitalist walking through his day with AI, a TV report on AI scribes and their privacy tradeoffs, a GP listing the ways he uses AI to claw back admin time. I ended up merging notes from all three into one backlog, and a pattern stood out: the thing doctors want most is not diagnosis, it's escape from paperwork.
 
 Every tool chasing that demand assumes a Western clinic. They integrate with an EHR, run on a desktop, price in dollars. Most of India's doctors work from a phone. Many clinics have no EHR at all: notes live on paper, lab reports arrive as photos on WhatsApp, and the doctor is the database. An assistant for that reality has to read a photographed lab panel, work on a mid-range Android phone, and answer in the language the patient speaks. Nobody was building that, so I did.
 

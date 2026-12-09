@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "arial",
+        "createdAt": "2026-12-09T06:10:43.467Z",
+        "reason": "Claude decided: ATS resume build script; user asked for the most common ATS-friendly template, where a standard system font like Arial is the deliberate, parser-safe choice"
+      }
+    ]
+  }
+}

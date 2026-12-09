@@ -33,6 +33,27 @@ The site configuration is managed through `config.toml`. Here's how to modify di
    - TILs (Today I Learned) go in `content/tils`
    - Projects are configured in `content/projects/data.toml`
 
+## Resume
+
+The resume is generated from one file, `resume-builder/content.js`.
+Edit it, then rebuild:
+
+```sh
+cd resume-builder
+npm install     # first time only
+npm run build
+```
+
+One build writes:
+
+- `content/resume/data.json`: the data behind `/resume` (the old `/resume/frontend` URL redirects there)
+- `Abhimanyu_Sikarwar_frontend.pdf` and `.docx`: ATS-friendly files (A4, single column, Arial) for job applications
+- `Abhimanyu_Sikarwar_frontend.json`: the same resume in the [JSON Resume](https://jsonresume.org/schema) format
+
+The PDF is printed with headless Google Chrome, so Chrome must be installed at
+`/Applications/Google Chrome.app`. Don't edit `content/resume/data.json` by hand;
+the next build overwrites it.
+
 ## Theme Customization
 
 The site supports both light and dark themes through CSS variables in `static/styles/main.css`. Here's how to customize the colors:
