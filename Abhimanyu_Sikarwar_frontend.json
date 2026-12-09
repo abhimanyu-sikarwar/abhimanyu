@@ -15,8 +15,8 @@
     "profiles": [
       {
         "network": "LinkedIn",
-        "username": "sikarwarabhi",
-        "url": "https://linkedin.com/in/sikarwarabhi"
+        "username": "abhimanyu-sikarwar",
+        "url": "https://www.linkedin.com/in/abhimanyu-sikarwar/"
       },
       {
         "network": "GitHub",
@@ -235,6 +235,6 @@
   ],
   "meta": {
     "version": "v1.0.0",
-    "lastModified": "2026-12-09T07:46:15"
+    "lastModified": "2026-12-09T18:26:07"
   }
 }

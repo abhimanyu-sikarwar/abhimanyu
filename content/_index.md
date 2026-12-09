@@ -19,7 +19,7 @@ Before Kodo, I led a team of frontend, backend and ML engineers at [Artivatic Da
 
 Outside work I'm building [mCharge](https://mcharge.in), an AI assistant for India's doctors. It writes clinical notes and discharge summaries, reads photos of lab reports and ECGs, checks drug doses and interactions, and explains a diagnosis in the patient's language. I shipped the Android and web apps in six weeks. Its [tools directory](https://mcharge.in/tools) has 37 clinical calculators, 23 data lookups, and 24 medical datasets, all callable by any AI assistant over [MCP](https://modelcontextprotocol.io/).
 
-My [resume](@/resume/index.md) has the details. I write about what I build in [posts](@/posts/_index.md), and you can also find me on [GitHub](https://github.com/abhimanyu-sikarwar), [LinkedIn](https://www.linkedin.com/in/sikarwarabhi), and [X](https://x.com/sikarwarabhi).
+My [resume](@/resume/index.md) has the details. I write about what I build in [posts](@/posts/_index.md), and you can also find me on [GitHub](https://github.com/abhimanyu-sikarwar), [LinkedIn](https://www.linkedin.com/in/abhimanyu-sikarwar/), and [X](https://x.com/sikarwarabhi).
 
   </div>
 

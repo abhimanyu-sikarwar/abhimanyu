@@ -7,7 +7,7 @@ module.exports = {
     { text: "Bengaluru, India" },
     { text: "+91-9711048756" },
     { text: "abhimanyusikarwar@outlook.com", link: "mailto:abhimanyusikarwar@outlook.com" },
-    { text: "linkedin.com/in/sikarwarabhi", link: "https://linkedin.com/in/sikarwarabhi" },
+    { text: "linkedin.com/in/abhimanyu-sikarwar", link: "https://www.linkedin.com/in/abhimanyu-sikarwar/" },
     { text: "github.com/abhimanyu-sikarwar", link: "https://github.com/abhimanyu-sikarwar" },
     { text: "abhimanyusikarwar.com", link: "https://abhimanyusikarwar.com" },
   ],
